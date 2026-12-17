@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+wheels/
+tests/samples/*.png
+tests/samples/*.tif
+.pytest_cache/

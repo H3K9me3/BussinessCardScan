@@ -1,0 +1,9 @@
+# 任意: Tesseract を副エンジンとして使う場合（Tesseract本体は別途インストール）
+pytesseract>=0.3.10
+# 任意: テスト
+pytest>=8.0
+# 任意: exe化
+pyinstaller>=6.0
+# 任意: PaddleOCR（高精度だがサイズ大。モデルの事前配置が必要。docs/HANDOFF_FOR_CHATGPT.md 参照）
+# paddleocr
+# paddlepaddle

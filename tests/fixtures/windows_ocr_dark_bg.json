@@ -1,0 +1,640 @@
+{
+ "source": "Windows.Media.Ocr 実機出力（架空名刺 a4_scan_dark_bg.png）",
+ "cards": [
+  {
+   "id": 7,
+   "ocr_lines": [
+    {
+     "text": "合同会社プレースホルダー",
+     "bbox": [
+      86,
+      56,
+      521,
+      42
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "代表社員",
+     "bbox": [
+      83,
+      142,
+      118,
+      27
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "渡辺翔",
+     "bbox": [
+      86,
+      200,
+      283,
+      76
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "Sho Watanabe",
+     "bbox": [
+      82,
+      303,
+      196,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 810 ー 0001",
+     "bbox": [
+      83,
+      443,
+      153,
+      22
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "福岡県福岡市中央区天神 2 ー 2 ー 2",
+     "bbox": [
+      80,
+      479,
+      382,
+      26
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "TEL 092 ー 711 ー 2233",
+     "bbox": [
+      79,
+      519,
+      254,
+      22
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "sho@example.jp www.example.jp",
+     "bbox": [
+      80,
+      556,
+      487,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ocr_lines": [
+    {
+     "text": "株式会社モック自動車",
+     "bbox": [
+      55,
+      61,
+      457,
+      42
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "電子制御開発部",
+     "bbox": [
+      56,
+      135,
+      222,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "工ノン一ア",
+     "bbox": [
+      56,
+      184,
+      159,
+      27
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "イトウケン",
+     "bbox": [
+      57,
+      231,
+      126,
+      21
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "伊藤健",
+     "bbox": [
+      60,
+      258,
+      273,
+      73
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "Ken lto",
+     "bbox": [
+      579,
+      297,
+      97,
+      21
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 252 ー 0801 神奈川県藤沢市長後 1 ー 2 ー 3",
+     "bbox": [
+      61,
+      405,
+      492,
+      27
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "TEL 0466 ー 12 ー 3456 FAX 0466 ー 12 ー 3457",
+     "bbox": [
+      58,
+      448,
+      533,
+      22
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "E-maiI: ken.ito@example.co.jp",
+     "bbox": [
+      61,
+      527,
+      420,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "www.example. CO. JP",
+     "bbox": [
+      60,
+      567,
+      270,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ocr_lines": [
+    {
+     "text": "ー化学株式会社",
+     "bbox": [
+      172,
+      57,
+      302,
+      40
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "研究開発センター 主任研究員",
+     "bbox": [
+      82,
+      141,
+      407,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "高橋 美咲",
+     "bbox": [
+      85,
+      199,
+      368,
+      77
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "Misaki Takahashi",
+     "bbox": [
+      82,
+      303,
+      224,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 530 ー 0001",
+     "bbox": [
+      82,
+      443,
+      153,
+      21
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "大阪府大阪市北区梅田 1 ー 1 ー 1",
+     "bbox": [
+      78,
+      478,
+      353,
+      26
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "TEL 06 ー 6111 ー 2222",
+     "bbox": [
+      77,
+      519,
+      254,
+      21
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "misaki.takahashi@example.0 「 g",
+     "bbox": [
+      78,
+      556,
+      422,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "WWW. example. 0「g",
+     "bbox": [
+      534,
+      557,
+      250,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ocr_lines": [
+    {
+     "text": "テス ト物流株式会社",
+     "bbox": [
+      63,
+      68,
+      410,
+      43
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "営業部",
+     "bbox": [
+      61,
+      143,
+      94,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "ロ",
+     "bbox": [
+      62,
+      207,
+      15,
+      12
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "鈴木 一郎",
+     "bbox": [
+      64,
+      266,
+      354,
+      72
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "スズキイチロウ",
+     "bbox": [
+      61,
+      237,
+      175,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "lchiro Suzuki",
+     "bbox": [
+      584,
+      304,
+      173,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 460 ー 0008 愛知県名古屋市中区栄 3-4 ー 5",
+     "bbox": [
+      65,
+      414,
+      521,
+      26
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "TEL 052 ー 333 ー 4444 FAX 052 ー 333-4445",
+     "bbox": [
+      61,
+      456,
+      534,
+      24
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "E-mail: i.suzuki@example.net",
+     "bbox": [
+      64,
+      535,
+      406,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "WWW. example. net",
+     "bbox": [
+      63,
+      576,
+      248,
+      28
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ocr_lines": [
+    {
+     "text": "架空電子工業株式会社",
+     "bbox": [
+      87,
+      60,
+      435,
+      41
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "品質保証部第ニグループ 主任",
+     "bbox": [
+      84,
+      143,
+      418,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "佐藤 花子",
+     "bbox": [
+      85,
+      203,
+      370,
+      76
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "Hanako Sato",
+     "bbox": [
+      83,
+      306,
+      170,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 220 ー 0012",
+     "bbox": [
+      84,
+      446,
+      153,
+      22
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "神奈川県横浜市西区みなとみらい 2 ー 3 ー 4",
+     "bbox": [
+      80,
+      481,
+      493,
+      27
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "T 045 ー 222 ー 3333 / M 090 ー 1111 ー 2222",
+     "bbox": [
+      79,
+      521,
+      497,
+      26
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "h-sato@example.com https://www.example.com",
+     "bbox": [
+      81,
+      558,
+      694,
+      31
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ocr_lines": [
+    {
+     "text": "株式会社サンプル精機",
+     "bbox": [
+      56,
+      55,
+      455,
+      45
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "技術開発本部電装設計部",
+     "bbox": [
+      55,
+      131,
+      360,
+      31
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "課長",
+     "bbox": [
+      55,
+      179,
+      61,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "山田 太郎",
+     "bbox": [
+      63,
+      253,
+      346,
+      73
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "Taro Yamada",
+     "bbox": [
+      574,
+      291,
+      182,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "〒 100 ー 0005 東京都千代田区丸の内 1 ー 2 ー 3 サンプルヒル 5F",
+     "bbox": [
+      58,
+      400,
+      744,
+      28
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "TEL 03 ー 1234 ー 5678 FAX 03 ー 1234 ー 5679",
+     "bbox": [
+      53,
+      443,
+      534,
+      24
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "E-mail: ta 「0.yamada@example.co. JP",
+     "bbox": [
+      55,
+      523,
+      501,
+      30
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "www.example.co. JP",
+     "bbox": [
+      54,
+      564,
+      270,
+      29
+     ],
+     "confidence": null,
+     "engine": "windows"
+    },
+    {
+     "text": "ヤマタタロウ",
+     "bbox": [
+      55,
+      225,
+      149,
+      23
+     ],
+     "confidence": null,
+     "engine": "windows"
+    }
+   ]
+  }
+ ]
+}

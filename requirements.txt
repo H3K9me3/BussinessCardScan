@@ -1,0 +1,22 @@
+# 必須（すべてオフラインで動作。pip install 時のみネット接続が必要）
+PySide6-Essentials>=6.6   # 画面部品のみの軽量版（QtWidgets・QtSvg・日本語訳を含む）
+opencv-python-headless>=4.8
+numpy>=1.26
+Pillow>=10.0
+rapidfuzz>=3.0
+phonenumbers>=8.13
+openpyxl>=3.1
+pypdfium2>=4.20
+pykakasi>=2.2
+segno>=1.5          # iPhone登録用のQRコード（純Python）
+rapidocr>=3.0       # 高精度OCR（PP-OCRv6。モデル同梱・オフライン。Apache-2.0）
+onnxruntime>=1.20   # rapidocr の実行エンジン（CPU。MIT）
+
+# Windows標準OCR（Windows.Media.Ocr）を Python から呼ぶためのバインディング
+winrt-runtime>=2.0; sys_platform == "win32"
+winrt-Windows.Foundation>=2.0; sys_platform == "win32"
+winrt-Windows.Foundation.Collections>=2.0; sys_platform == "win32"
+winrt-Windows.Globalization>=2.0; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging>=2.0; sys_platform == "win32"
+winrt-Windows.Media.Ocr>=2.0; sys_platform == "win32"
+winrt-Windows.Storage.Streams>=2.0; sys_platform == "win32"
